@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Drift — Chart the Dark Reach</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04040f;
+    overflow: hidden;
+    height: 100%;
+  }
+  #game {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    margin: 0 auto;
+    background: #04040f;
+    cursor: crosshair;
+  }
+  #status {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status" aria-live="polite">mode=title</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
